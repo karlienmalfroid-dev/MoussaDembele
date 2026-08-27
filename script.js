@@ -96,8 +96,8 @@ const translations = {
 
     "bio.eyebrow": "Biografie",
     "bio.title": "Een stem, doorgegeven via generaties griots",
-    "bio.p1": "Moussa Dembélé is een charismatische multi-instrumentalist uit Burkina Faso, met muzikale wortels diep in de griot-traditie van zijn thuisland. Opgegroeid in een familie van verhalenvertellers en muzikanten, speelt Moussa elk instrument met meesterschap en ziel — van balafoon en kora tot djembé en n'goni.",
-    "bio.p2": "Gebaseerd in Gent, België, verweeft hij eeuwenoude traditie met jazz, rock, psychedelica en vrije improvisatie — solo, in intieme duo's, en met volledige bands, in België en daarbuiten.",
+    "bio.p1": "Moussa Dembélé is djembéspeler, koraspeler en balafoonspeler — een charismatische multi-instrumentalist en griot muzikant uit Burkina Faso, met muzikale wortels diep in de griot-traditie van zijn thuisland. Opgegroeid in een familie van verhalenvertellers en muzikanten, speelt Moussa elk instrument met meesterschap en ziel — van balafoon en kora tot djembé en n'goni.",
+    "bio.p2": "Gebaseerd in Gent, België, verweeft hij eeuwenoude traditie met jazz, rock, psychedelica en vrije improvisatie — solo, in intieme duo's, en met volledige bands, doorheen Vlaanderen, België en daarbuiten.",
     "bio.fact1_k": "Gevestigd in",
     "bio.fact2_k": "Herkomst",
     "bio.fact2_v": "Burkina Faso",
@@ -139,8 +139,8 @@ const translations = {
     "yelemani.watch": "Bekijk",
 
     "courses.eyebrow": "Leer bij Moussa",
-    "courses.title": "Djembé-cursus in Gent",
-    "courses.desc": "Wekelijkse groepslessen voor beginners en gevorderden, bij De Wolk in Gent. Geen ervaring nodig voor het beginnersuur — djembés worden voorzien.",
+    "courses.title": "Djembé lessen en cursus in Gent",
+    "courses.desc": "Wekelijkse groepslessen om djembé te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent. Geen ervaring nodig voor het beginnersuur — djembés worden voorzien.",
     "courses.cta": "Inschrijven: de.wolk@gmail.com",
 
     "private.eyebrow": "Op locatie",
@@ -153,7 +153,7 @@ const translations = {
 
     "contact.eyebrow": "Neem contact op",
     "contact.title": "Boek Moussa voor jouw evenement",
-    "contact.sub": "Voor concerten, feesten, festivals, workshops of cursussen — telefonisch bereik je Moussa het snelst.",
+    "contact.sub": "Voor concerten, optredens, feesten, festivals, workshops of cursussen — telefonisch bereik je Moussa het snelst.",
     "contact.phone_label": "Bel of WhatsApp",
     "contact.email_label": "E-mail",
     "contact.follow": "Volg mee"
@@ -260,7 +260,7 @@ document.querySelectorAll(".lang-btn").forEach(btn => {
   btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
 });
 
-let initialLang = "en";
+let initialLang = "nl";
 try {
   const saved = localStorage.getItem("moussa-lang");
   if (saved && translations[saved]) initialLang = saved;
