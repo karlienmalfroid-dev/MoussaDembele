@@ -140,7 +140,7 @@ const translations = {
 
     "courses.eyebrow": "Leer bij Moussa",
     "courses.title": "Djembé lessen en cursus in Gent",
-    "courses.desc": "Wekelijkse groepslessen om djembé te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent. Geen ervaring nodig voor het beginnersuur — djembés worden voorzien.",
+    "courses.desc": "Wekelijkse groepslessen om djembé te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent.",
     "courses.cta": "Inschrijven: de.wolk@gmail.com",
 
     "private.eyebrow": "Op locatie",
