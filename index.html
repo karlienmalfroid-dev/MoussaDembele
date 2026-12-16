@@ -90,6 +90,54 @@
           "priceCurrency": "EUR"
         }
       ]
+    },
+    {
+      "@type": "Course",
+      "name": "Kora cursus in Gent",
+      "description": "Wekelijkse kora lessen om kora te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent.",
+      "provider": {
+        "@type": "Person",
+        "name": "Moussa Dembélé"
+      },
+      "location": {
+        "@type": "Place",
+        "name": "De Wolk",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Warandestraat 13",
+          "postalCode": "9000",
+          "addressLocality": "Gent",
+          "addressCountry": "BE"
+        }
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "Onsite",
+        "courseWorkload": "PT1H15M",
+        "startDate": "2027-01-06",
+        "endDate": "2027-03-24",
+        "instructor": {
+          "@type": "Person",
+          "name": "Moussa Dembélé"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "De Wolk",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Warandestraat 13",
+            "postalCode": "9000",
+            "addressLocality": "Gent",
+            "addressCountry": "BE"
+          }
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "11 lessen",
+        "price": "165.00",
+        "priceCurrency": "EUR"
+      }
     }
   ]
 }
@@ -125,7 +173,8 @@
       <div class="nav-item">
         <a href="#courses" data-i18n="nav.courses">Courses</a>
         <div class="nav-dropdown">
-          <a href="#course-weekly" data-i18n="courses.title">Djembé course in Gent</a>
+          <a href="#course-djembe" data-i18n="courses.title">Djembé course in Gent</a>
+          <a href="#course-kora" data-i18n="courses.kora_title">Kora course in Gent</a>
           <a href="#course-private" data-i18n="private.title">Private djembé workshop</a>
         </div>
       </div>
@@ -319,16 +368,30 @@
 <!-- ===== COURSES ===== -->
 <section class="courses" id="courses">
   <div class="courses-inner">
-    <div class="courses-text" id="course-weekly">
+    <div class="courses-text" id="course-djembe">
       <p class="eyebrow eyebrow-light" data-i18n="courses.eyebrow">Learn with Moussa</p>
       <h2 data-i18n="courses.title">Djembé course in Gent</h2>
-      <p data-i18n="courses.desc">Weekly group lessons for beginners and experienced players alike, at De Wolk in Gent. No prior experience needed for the beginners' hour — djembés are provided.</p>
+      <p data-i18n="courses.desc">Weekly group lessons for beginners and experienced players alike, at De Wolk in Gent.</p>
 
       <a href="mailto:de.wolk@gmail.com?subject=Djembe%20cursus%20inschrijving" class="btn btn-primary" data-i18n="courses.cta">Sign up: de.wolk@gmail.com</a>
     </div>
 
     <div class="courses-flyer">
       <img src="assets/djembe-cursus-de-wolk-gent-flyer-jan2027.jpg" alt="Djembé cursus flyer — De Wolk, Gent, januari t.e.m. juni 2027" loading="lazy">
+    </div>
+  </div>
+
+  <div class="courses-inner" id="course-kora">
+    <div class="courses-text">
+      <p class="eyebrow eyebrow-light" data-i18n="courses.eyebrow">Learn with Moussa</p>
+      <h2 data-i18n="courses.kora_title">Kora course in Gent</h2>
+      <p data-i18n="courses.kora_desc">Weekly group lessons to learn kora, for beginners and experienced players alike, at De Wolk in Gent. Koras are provided for those without their own instrument.</p>
+
+      <a href="mailto:de.wolk@gmail.com?subject=Kora%20cursus%20inschrijving" class="btn btn-primary" data-i18n="courses.kora_cta">Sign up: de.wolk@gmail.com</a>
+    </div>
+
+    <div class="courses-flyer">
+      <img src="assets/kora-cursus-de-wolk-gent-flyer-jan2027.jpg" alt="Kora cursus flyer — De Wolk, Gent, januari t.e.m. maart 2027" loading="lazy">
     </div>
   </div>
 

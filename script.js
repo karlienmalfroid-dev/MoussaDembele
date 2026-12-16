@@ -62,8 +62,11 @@ const translations = {
 
     "courses.eyebrow": "Learn with Moussa",
     "courses.title": "Djembé course in Gent",
-    "courses.desc": "Weekly group lessons for beginners and experienced players alike, at De Wolk in Gent. No prior experience needed for the beginners' hour — djembés are provided.",
+    "courses.desc": "Weekly group lessons for beginners and experienced players alike, at De Wolk in Gent.",
     "courses.cta": "Sign up: de.wolk@gmail.com",
+    "courses.kora_title": "Kora course in Gent",
+    "courses.kora_desc": "Weekly group lessons to learn kora, for beginners and experienced players alike, at De Wolk in Gent. Koras are provided for those without their own instrument.",
+    "courses.kora_cta": "Sign up: de.wolk@gmail.com",
 
     "private.eyebrow": "On location",
     "private.title": "Private djembé workshop",
@@ -142,6 +145,9 @@ const translations = {
     "courses.title": "Djembé lessen en cursus in Gent",
     "courses.desc": "Wekelijkse groepslessen om djembé te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent.",
     "courses.cta": "Inschrijven: de.wolk@gmail.com",
+    "courses.kora_title": "Kora lessen en cursus in Gent",
+    "courses.kora_desc": "Wekelijkse groepslessen om kora te leren spelen, voor beginners en gevorderden, bij De Wolk in Gent. Kora's worden voorzien voor wie geen eigen instrument heeft.",
+    "courses.kora_cta": "Inschrijven: de.wolk@gmail.com",
 
     "private.eyebrow": "Op locatie",
     "private.title": "Privé djembé-workshop",
@@ -218,8 +224,11 @@ const translations = {
 
     "courses.eyebrow": "Apprendre avec Moussa",
     "courses.title": "Cours de djembé à Gand",
-    "courses.desc": "Cours collectifs hebdomadaires pour débutants et joueurs expérimentés, chez De Wolk à Gand. Aucune expérience requise pour l'heure débutants — les djembés sont fournis.",
+    "courses.desc": "Cours collectifs hebdomadaires pour débutants et joueurs expérimentés, chez De Wolk à Gand.",
     "courses.cta": "Inscription : de.wolk@gmail.com",
+    "courses.kora_title": "Cours de kora à Gand",
+    "courses.kora_desc": "Cours collectifs hebdomadaires pour apprendre la kora, pour débutants et joueurs expérimentés, chez De Wolk à Gand. Des koras sont fournies pour qui n'a pas son propre instrument.",
+    "courses.kora_cta": "Inscription : de.wolk@gmail.com",
 
     "private.eyebrow": "Sur place",
     "private.title": "Atelier djembé privé",

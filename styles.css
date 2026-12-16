@@ -470,6 +470,7 @@ p{margin:0 0 1em;}
 }
 .courses-text h2{color:var(--ivory);font-size:clamp(1.8rem,3vw,2.6rem);}
 .courses-text > p{color:var(--parchment-soft);max-width:52ch;margin-bottom:1.6em;}
+.courses-inner + .courses-inner{border-top:1px solid var(--ink-line);}
 .courses-flyer img{
   border-radius:var(--radius);
   box-shadow:0 30px 60px -20px rgba(0,0,0,.6);
